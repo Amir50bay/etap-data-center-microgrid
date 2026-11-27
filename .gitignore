@@ -1,0 +1,8 @@
+# ETAP project/backup files are not published
+*.BAK
+*.OTI
+*.SA2S
+
+# OS files
+Thumbs.db
+.DS_Store
