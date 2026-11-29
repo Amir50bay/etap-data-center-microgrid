@@ -1,6 +1,6 @@
 # ETAP Model of a ~10 MW Data Center Microgrid
 
-A design study of a generic 10.4 MW hyperscale data center power system, modelled in ETAP 24.0.2. It covers short-circuit duty against equipment ratings (ANSI C37 method), independent hand-calculation checks, and load flow in four switching states. It is **not** a model of any real facility.
+A design study of a generic 10.4 MW hyperscale data center power system, modelled in ETAP 24.0.2. It covers short-circuit duty against equipment ratings (ANSI C37 method), independent hand-calculation checks, and load flow in four switching states. Phase 2 adds protection coordination (time-current curves in ETAP Star), IEEE 1584 arc flash on one critical path, and an independent load-flow and short-circuit check in Python (pandapower). It is **not** a model of any real facility.
 
 ## System
 
@@ -28,6 +28,25 @@ All values come from ETAP runs. Details and sources are in the report.
 
 The 0.48 kV fault current at the lumped boards LV-2A and LV-2B (87.5 kA) is an artifact of lumping three 2.5 MVA units into one 7.5 MVA transformer. Boards fed by single 2.5 MVA units see about 41 to 44 kA. This is explained in the report.
 
+## Phase 2: protection coordination and arc flash
+
+Critical path: 34.5 kV utility → TR1 → SWGR-A → US-1A → LV-1A (relays R-T1, R-S1, R-F1A and the LV breaker CB-LV1A), normal configuration, generators open. Pickups and time dials are my own settings on library devices. Details, settings and figures are in `protection_arc_flash/`.
+
+| Check | Result |
+|---|---|
+| Fault on SWGR-A (3.924 kA) | R-S1 operates at 430 ms, R-T1 would operate at 918 ms as backup |
+| Fault on LV-1A (36.195 kA) | CB-LV1A 60 ms, R-F1A 457 ms, R-S1 1959 ms, R-T1 4716 ms |
+| Smallest gap between neighbouring devices | 397 ms (target 200 to 300 ms) |
+| Arc flash, SWGR-A (36 in) | 2.87 cal/cm², clearing time 0.533 s, level B |
+| Arc flash, LV-1A (18 in) | 3.31 cal/cm², clearing time 0.06 s, level B |
+| Arc flash, line side of CB-LV1A (18 in) | 37.03 cal/cm², clearing time 0.76 s, level E (highest value in the study) |
+| SWGR-A with a temporary instantaneous element on R-S1 (1600 A, 0.05 s) | 0.719 cal/cm², clearing time 0.133 s, level A. What-if run only, settings reverted |
+| MCC-A and SWGR-B | Not evaluated: no device with a curve upstream |
+| pandapower vs ETAP, load flow | Bus voltages within 0.03 %, transformer flows within 0.01 MW |
+| pandapower vs ETAP, short circuit | 34.5 kV within 0.1 %; 6 to 11 % higher at 0.48 and 13.8 kV (IEC 60909 vs ANSI) |
+
+All protection and arc-flash numbers come from ETAP runs; the hand check with the U3 curve equation reproduces the ETAP trip times. The pandapower model rebuilds the network from the ETAP exports; the UPS efficiency (96 %) and input power factor (0.9) were back-calculated from the ETAP flows because they are not in the export, so the flows at the unit substations are not an independent check. See `python/README.md`.
+
 ## Method
 
 Every input in the Design Basis table carries one label: **Public** (published source, named), **Library** (ETAP library data), **Assumed** (typical for the application, no source claimed) or **Calculated**. Only one input, the 5.75 % unit-substation impedance, traces to a published document; the rest is assumed.
@@ -46,6 +65,11 @@ Short-circuit study: ANSI C37, 1/2 cycle network, maximum case. Load flow: four 
 | `screenshots/SC_01_3ph_max.png` | 3-phase fault currents, generators in service |
 | `screenshots/SC_02_3ph_grid_only.png` | 3-phase fault currents, generators out of service |
 | `screenshots/SC_03_lg_max.png` | Line-to-ground fault currents, generators in service |
+| `protection_arc_flash/Protection_Arc_Flash_ETAP_Phase2.pdf` | Phase 2 report: settings, coordination results, arc flash, limitations (also `.docx`) |
+| `protection_arc_flash/protection_settings.md` | Protection settings and ETAP trip-time tables |
+| `protection_arc_flash/figures/` | ETAP Star time-current curves, sequence of operation, arc-flash one-line |
+| `data/etap_export/` | ETAP exports (model data, load flow, short circuit, arc flash) as CSV and xlsx, with a README |
+| `python/pp_crosscheck.py` | pandapower cross-check of load flow and short circuit; results in `python/results/` |
 | `concept/Concept_One_Line_v1.pdf` | Initial concept diagram. Some values were revised during the build; the report holds the final data |
 
 The ETAP project file is not included. The screenshots and reports show all results.
@@ -58,7 +82,9 @@ The ETAP project file is not included. The screenshots and reports show all resu
 - Part of the generator reactance set comes from ETAP typical data
 - Load flow is steady state: transfer time, generator start and battery response are not modelled, and the batteries carry no load in the four states
 - The grid-only fault currents are read from the one-line diagram, not from a printed report
+- Phase 2 covers one path only; MCC-A and SWGR-B have no arc-flash result, ground faults are not modelled, and the 34.5 kV level is outside IEEE 1584
+- Protection settings and breaker opening time (83.3 ms) are my own assumptions on library devices; the arc-flash enclosure data are generic
 
 ## Tools
 
-ETAP 24.0.2, ANSI C37 short-circuit method.
+ETAP 24.0.2 (ANSI C37 short circuit, Star protection coordination, IEEE 1584-2018 arc flash), Python with pandapower 3.5.
