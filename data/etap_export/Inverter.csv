@@ -1,0 +1,3 @@
+Info | ID,DC Bus,AC Bus,In Service,State,Operation Mode,Output Connection,Rating | DC | Power Rating,Unit,V,%Vmax,%Vmin,AC | Power Rating,Unit,kV,%PF,Grounding,SC | ANSI | %Imax,%Imin,PF Option,UD PF,IEC | I(1)sk1PF,I(1)sk2PF,IkPFmax,IkPFmin,Auto Trip,Trip Time,%V shut-off,Ctrl Adjust. Angle,OTI GUID
+BESS-A,DC-A,SWGR-A,Yes,As-Built,Voltage Control,3 Phase,2551,KW,1000,110,0,2499.98,KVA,13.8,100,Not Grounded,110,100,Reactive Current Priority,--,110,110,110,100,No,--,--,0,{207EEAFD-FC95-4D1A-9AF8-97D5727E43EA}
+BESS-B,DC-B,SWGR-B,Yes,As-Built,Voltage Control,3 Phase,2551,KW,1000,110,0,2499.98,KVA,13.8,100,Not Grounded,110,100,Reactive Current Priority,--,110,110,110,100,No,--,--,0,{AB264E42-035A-400A-B462-414A9C89506F}

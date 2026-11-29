@@ -1,0 +1,6 @@
+Motor ID,Quantity,Data Type,Priority,RUN_INT_SP,"Service Type 
+1 = Inservice",State,Motor Voltage (kV),Motor Rating | Value,Unit,% Loading 1,Phase,Cont DF,Interm DF,Spare DF,PF (100%),PF (75%),PF (50%),EFF (100%),EFF (75%),EFF (50%),% Locked Rotor Current,% Starting PF,Starting Device,X0,X0/R,X2,X2/R,NEMA Code,Grounding | Delta/Y,Type,Amp,Rated RPM,% Slip,Service Factor,Stall Time Hot Start,Stall Time Cold Start,OTI GUID
+CH1,1,DataType1,Priority1,Continuous,1,As-Built,0.48,500,kW,75.0,3,100,50,0,92.2,92.2,92.2,93.4,93.4,93.4,600,17.4,0,20,0,20,0,--,Y,Open,--,1799,0.1,1,0,0,{2ABED135-C212-4AC2-BE1D-BD2B551E75C3}
+CH2,1,DataType1,Priority1,Continuous,1,As-Built,0.48,500,kW,75.0,3,100,50,0,92.2,92.2,92.2,93.4,93.4,93.4,600,17.4,0,20,0,20,0,--,Y,Open,--,1799,0.1,1,0,0,{FC09EB04-227E-4897-902A-8093F8344A75}
+CH3,1,DataType1,Priority1,Continuous,1,As-Built,0.48,500,kW,75.0,3,100,50,0,92.2,92.2,92.2,93.4,93.4,93.4,600,17.4,0,20,0,20,0,--,Y,Open,--,1799,0.1,1,0,0,{AB44A901-50A0-49B9-AF8E-1EA7C4C30BBB}
+CH4,1,DataType1,Priority1,Continuous,1,As-Built,0.48,500,kW,75.0,3,100,50,0,92.2,92.2,92.2,93.4,93.4,93.4,600,17.4,0,20,0,20,0,--,Y,Open,--,1799,0.1,1,0,0,{E3402116-16E7-4169-911F-F4ECC1F2C9BE}

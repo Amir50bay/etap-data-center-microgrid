@@ -1,0 +1,6 @@
+Heater ID,Quantity,Data Type,Priority,RUN_INT_SP,In Service,State,Voltage (kV),Rating (kW),% PF,Phase,Cont DF,Interm DF,Spare DF,Delta-Y Connection,OTI GUID
+AUX-A,1,DataType1,Priority4,Continuous,Yes,As-Built,0.48,200,90.0,3,100,50,0,Y,{0DEB64CA-9248-4459-AE52-C01E7B8654C5}
+AUX-B,1,DataType1,Priority4,Continuous,Yes,As-Built,0.48,200,90.0,3,100,50,0,Y,{5FAEA1FB-34E3-4DA8-A255-6ACDDEFB99C9}
+IT-1,1,DataType1,Priority4,Continuous,Yes,As-Built,0.48,2000,100.0,3,100,50,0,Y,{2A43EEA1-E0B2-436F-82E8-874B5DA6D788}
+IT-2,1,DataType1,Priority4,Continuous,Yes,As-Built,0.48,3000,100.0,3,100,50,0,Y,{F31656EC-C649-41A3-A8F6-A6DEE52136C3}
+IT-4,1,DataType1,Priority4,Continuous,Yes,As-Built,0.48,3000,100.0,3,100,50,0,Y,{83CBDE2E-C872-42E6-B575-B94B4A5CD0A3}

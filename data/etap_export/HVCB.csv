@@ -1,0 +1,26 @@
+Info | ID,In Service,State,Status,Ratings | Standard,Has Association,Is Generator CB,Manufactuer,Model,ANSI | Amps,Maximum kV,Tot/Sym,Rated Int. kA,Max. Int. kA,C & L rms,C & L Peak,Cycles,CPT (cycle),OTI GUID
+CB-3A,Yes,As-Built,Closed,ANSI,No,No,none,none,1200,38,Symmetrical,31.5,31.5,50,85,5,3,{C9B8743C-8DAE-4061-BC47-39F43EE6F6F9}
+CB-3B,Yes,As-Built,Open,ANSI,No,No,none,none,1200,38,Symmetrical,31.5,31.5,50,85,5,3,{CE06A9BD-FB88-4372-8F82-0AB808F66363}
+CB-3SA,Yes,As-Built,Open,ANSI,No,Yes,none,none,1200,15.5,Symmetrical,25,25,40,68,5,3,{F9C28D0A-CA50-4BE3-9B13-FCE29721F78F}
+CB-3SB,Yes,As-Built,Open,ANSI,No,Yes,none,none,1200,15.5,Symmetrical,25,25,40,68,5,3,{1349F16D-255F-478A-8E4D-6A8C8D00D18F}
+CB-BA,Yes,As-Built,Closed,ANSI,No,No,none,none,1200,15.5,Symmetrical,25,25,40,68,5,3,{A88F6BA4-6238-4EF3-ADB3-4E704FE94D25}
+CB-BB,Yes,As-Built,Closed,ANSI,No,Yes,none,none,1200,15.5,Symmetrical,25,25,40,68,5,3,{5BCB8926-341B-4F39-AAFA-AEF5D6DAFEE1}
+CB-F1A,Yes,As-Built,Closed,ANSI,No,Yes,none,none,1200,15.5,Symmetrical,25,25,40,68,5,3,{DAC2297D-A7C5-477F-9C4B-0ACCDAC601BF}
+CB-F1B,Yes,As-Built,Closed,ANSI,No,Yes,none,none,1200,15.5,Symmetrical,25,25,40,68,5,3,{5E50B748-93E7-4A90-9130-C3C82BA9FF03}
+CB-F2A,Yes,As-Built,Closed,ANSI,No,Yes,none,none,1200,15.5,Symmetrical,25,25,40,68,5,3,{F942F6B8-4AC8-4F59-8E42-4A5C305E958A}
+CB-F2B-IT,Yes,As-Built,Closed,ANSI,No,No,none,none,1200,15.5,Symmetrical,25,25,40,68,5,3,{83346A90-DDDA-4BDC-B41F-F3E5F12C452C}
+CB-FMA,Yes,As-Built,Closed,ANSI,No,Yes,none,none,1200,15.5,Symmetrical,25,25,40,68,5,3,{95D637B4-BFE1-44A6-A8F8-28DEB45F9CF3}
+CB-FMB,Yes,As-Built,Closed,ANSI,No,Yes,none,none,1200,15.5,Symmetrical,25,25,40,68,5,3,{15452C34-F6E3-481B-9717-CC27568DCC3D}
+CB-G1,Yes,As-Built,Open,ANSI,No,Yes,ABB,5ADV36,1200,15.5,Symmetrical,25,25,40,68,5,3,{0DA1AF01-9863-4644-8FDA-A47F093066C5}
+CB-G2,Yes,As-Built,Open,ANSI,No,Yes,none,none,1200,15.5,Symmetrical,25,25,40,68,5,3,{9A77EE0A-84C9-480C-8F97-DF364E24A92C}
+CB-G3,Yes,As-Built,Open,ANSI,No,Yes,none,none,1200,15.5,Symmetrical,25,25,40,68,5,3,{1D2CFD64-25CA-442E-94B1-13FA4AC79F62}
+CB-G4,Yes,As-Built,Open,ANSI,No,Yes,none,none,1200,15.5,Symmetrical,25,25,40,68,5,3,{4EB0E5F1-D79B-4E4F-9978-13F6AAA76390}
+CB-MCCT,Yes,As-Built,Open,ANSI,No,No,none,none,3200,1.01,Symmetrical,65,65,65,104,5,3,{0EF5C997-983F-45A1-8302-480D8420DF54}
+CB-MVT,Yes,As-Built,Open,ANSI,No,No,none,none,1200,38,Symmetrical,31.5,31.5,50,85,5,3,{C1E91726-99B1-4B0E-B9C2-3885E520F8F8}
+CB-S1,Yes,As-Built,Closed,ANSI,No,Yes,none,none,1200,15.5,Symmetrical,25,25,40,68,5,3,{015023E8-9433-4650-BBD6-AEA348DDCF42}
+CB-S2,Yes,As-Built,Closed,ANSI,No,Yes,none,none,1200,15.5,Symmetrical,25,25,40,68,5,3,{87A86C2D-D4C1-41CA-BFAC-0E90E89782BA}
+CB-SGT,Yes,As-Built,Open,ANSI,No,Yes,none,none,1200,15.5,Symmetrical,25,25,40,68,5,3,{4FC19D41-37FB-43E4-B790-C8AA1DFC1DD7}
+CB-T1,Yes,As-Built,Closed,ANSI,No,No,none,none,1200,38,Symmetrical,31.5,31.5,50,85,5,3,{05BBA32E-25B9-436E-A768-E9980A82A765}
+CB-T2,Yes,As-Built,Closed,ANSI,No,No,none,none,1200,38,Symmetrical,31.5,31.5,50,85,5,3,{2669B456-3021-4E27-87D1-25E6B6730341}
+CB-UA,Yes,As-Built,Closed,ANSI,No,No,none,none,1200,38,Symmetrical,31.5,31.5,50,85,5,3,{47945919-C289-425D-B179-4112829D5A87}
+CB-UB,Yes,As-Built,Closed,ANSI,No,No,none,none,1200,38,Symmetrical,31.5,31.5,50,85,5,3,{7FAE2E14-EE49-4536-B846-4A09E8383B50}

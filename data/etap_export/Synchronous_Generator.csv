@@ -1,0 +1,5 @@
+Info | ID,In Service,State,Control Mode,Rating | Power | Value,Unit,Apparent Power | Value,Unit,kV,PF %,EFF %,Pole,"Impedance | Xd"" %","Xd""/Ra",X0 %,X0/R0,X2 %,X2/R2,Rdc %,Dynamic Model | Model Type,Xd %,Xq %,Tdo' (Sec),Xdu %,Xqu %,"Tdo"" (Sec)",Xd' %,Xq' %,Tqo' (Sec),XL %,"Xq"" %","Tqo"" (Sec)",Sbreak,S100,S120,Damping,OTI GUID
+GEN1,Yes,As-Built,Swing,4,MW,5,MVA,13.8,80.0,95.0,4,15,25,7,7,18,9,0,Subtransient,99,66,5.3,105,70,0.03,35,66,--,15,33,0.05,0.8,1.1,1.2,0,{05939C9B-1D07-4182-B4B4-59877879A101}
+GEN2,Yes,As-Built,Voltage Control,4,MW,5,MVA,13.8,80.0,95.0,4,15,25,7,7,18,9,0,Subtransient,99,66,5.3,105,70,0.03,35,66,--,15,33,0.05,0.8,1.1,1.2,0,{856FD48B-79B5-458F-8615-2F60C95822E5}
+GEN3,Yes,As-Built,Swing,4,MW,5,MVA,13.8,80.0,95.0,4,15,25,7,7,18,9,0,Subtransient,99,66,5.3,105,70,0.03,35,66,--,15,33,0.05,0.8,1.1,1.2,0,{0720C54B-03D1-42CA-BB89-A064BCAB4CC8}
+GEN4,Yes,As-Built,Voltage Control,4,MW,5,MVA,13.8,80.0,95.0,4,15,25,7,7,18,9,0,Subtransient,99,66,5.3,105,70,0.03,35,66,--,15,33,0.05,0.8,1.1,1.2,0,{26C4CB1D-16EB-4D7A-BA2C-30A29E77B252}
