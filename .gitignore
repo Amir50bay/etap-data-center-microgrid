@@ -6,3 +6,14 @@
 # OS files
 Thumbs.db
 .DS_Store
+*.MDF
+*.LDF
+*.AAFS
+*.LF1S
+*.SA1S
+*.SA3S
+*.SQ1S
+*.xls
+Data_Center*.bak
+Data_Center*.oti
+__pycache__/
